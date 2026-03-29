@@ -1,0 +1,13 @@
+# Distributed Anomaly Detection - Core Dependencies
+
+# Data processing and anomaly detection
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+
+# Real-time visualization dashboard
+plotly>=5.18.0
+dash>=2.14.0
+
+# System metrics for worker monitoring
+psutil>=5.9.0
